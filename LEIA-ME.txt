@@ -1,0 +1,7 @@
+KOAH Marcenaria - site institucional
+Abrir: index.html. Publicar: enviar todo o conteúdo desta pasta para a hospedagem.
+
+Páginas: index.html e projetos.html.
+Nova foto: salvar em img/ (.webp) e copiar um bloco <figure> na área desejada de projetos.html.
+Confirmar: CNPJ 26.029.285/0001-87, "mais de uma década" e nota 4,9 (37 avaliações), que é fixa no código.
+Após definir o domínio: URL completa em og:image, canonical e sitemap.
